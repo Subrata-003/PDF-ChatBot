@@ -1,0 +1,18 @@
+# --- Python & Backend ---
+backend/venv/
+backend/.env
+backend/__pycache__/
+*.pyc
+
+# --- React & Frontend ---
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+frontend/.env
+*.log
+
+# --- System & OS Files ---
+.DS_Store
+Thumbs.db
+.env
+node_modules/
